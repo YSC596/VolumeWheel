@@ -1,0 +1,11 @@
+/*
+ * VolumeWheel 图标资源脚本
+ *   windres icon.rc -O coff -o icon_mini.res
+ *   windres -DGLOBAL_HOOK icon.rc -O coff -o icon_global.res
+ * 然后把对应的 .res 传给 gcc / cl 链接即可（见 build.bat）。
+ */
+#ifdef GLOBAL_HOOK
+1 ICON "VolumeWheel_Global.ico"
+#else
+1 ICON "VolumeWheel.ico"
+#endif
